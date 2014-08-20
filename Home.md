@@ -3,7 +3,7 @@ Welcome to the Pink wiki!
 Current Todos:
 
 **Engine**
-* Finish with-ksmps macro
+* Finish with-buffer macro
 * Implement oversampling macro
 * Samples
   * Load sample into doubles-array table
