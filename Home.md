@@ -13,7 +13,7 @@ Current Todos:
   * add :num-channels option to oscillator functions, or create new versions of oscillator functions for multi-channel wave tables
 * engine->disk
   * Create asynchronous audio file writing functions that will write audio header on close
-*Synthesis
+* Synthesis
   * implement phase distortion synthesis functions (table, tablei, table3)
   * translate Van Duyne piano from Common Lisp Music
 * Filters
